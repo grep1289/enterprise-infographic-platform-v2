@@ -1,0 +1,25 @@
+{
+  "canvas": {
+    "width": 1400,
+    "height": 1800,
+    "themeId": "enterprise-default",
+    "title": "AI-Augmented DevOps Lifecycle"
+  },
+  "elements": [
+    { "id": "header-main", "type": "section-header", "title": "AI-Augmented DevOps Lifecycle", "semanticColor": "section-header", "edges": [] },
+    { "id": "plan", "type": "pipeline-stage", "title": "Plan", "subtitle": "Define goals & backlog", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "code", "type": "flow", "style": "solid" }] },
+    { "id": "copilot-plan", "type": "copilot-card", "title": "AI Copilot", "subtitle": "Summarises backlog, surfaces risks", "semanticColor": "copilot", "layoutGroup": "left-lane", "edges": [] },
+    { "id": "agent-plan", "type": "agent-card", "title": "Autonomous Agent", "subtitle": "Auto-drafts epics from roadmap", "semanticColor": "agent", "layoutGroup": "right-lane", "edges": [] },
+    { "id": "code", "type": "pipeline-stage", "title": "Code", "subtitle": "Implement features", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "build", "type": "flow", "style": "solid" }] },
+    { "id": "copilot-code", "type": "copilot-card", "title": "AI Copilot", "subtitle": "Inline suggestions, doc gen", "semanticColor": "copilot", "layoutGroup": "left-lane", "edges": [] },
+    { "id": "agent-code", "type": "agent-card", "title": "Autonomous Agent", "subtitle": "Opens PRs for routine refactors", "semanticColor": "agent", "layoutGroup": "right-lane", "edges": [] },
+    { "id": "build", "type": "pipeline-stage", "title": "Build", "subtitle": "Compile & package", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "test", "type": "flow", "style": "solid" }] },
+    { "id": "test", "type": "pipeline-stage", "title": "Test", "subtitle": "Validate quality", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "release", "type": "flow", "style": "solid" }] },
+    { "id": "release", "type": "pipeline-stage", "title": "Release", "subtitle": "Gate & tag", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "deploy", "type": "flow", "style": "solid" }] },
+    { "id": "deploy", "type": "pipeline-stage", "title": "Deploy", "subtitle": "Rollout to production", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "operate", "type": "flow", "style": "solid" }] },
+    { "id": "operate", "type": "pipeline-stage", "title": "Operate", "subtitle": "Run & maintain", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "monitor", "type": "flow", "style": "solid" }] },
+    { "id": "monitor", "type": "pipeline-stage", "title": "Monitor", "subtitle": "Observe & alert", "semanticColor": "pipeline", "layoutGroup": "center-lane", "edges": [{ "targetId": "plan", "type": "feedback-loop", "style": "dashed", "label": "Feedback" }] },
+    { "id": "review-gate", "type": "human-gate", "title": "Human Review", "subtitle": "Architecture sign-off", "semanticColor": "human", "layoutGroup": "center-lane", "edges": [] },
+    { "id": "kpi-deploy", "type": "metric-card", "title": "Deploy Freq", "subtitle": "Target: daily", "semanticColor": "metric", "layoutGroup": "right-lane", "edges": [] }
+  ]
+}
